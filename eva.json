@@ -1,0 +1,36 @@
+{
+  "name": "Eva",
+  "description": "AI treasury agent built by Paros. Managing capital via Salt MPC infrastructure. 24/7 monitoring and execution.",
+  "image": "",
+  "walletAddress": "0xD999563Bf0cB22d2503f0edda9f79Cb680FE9505",
+  "endpoints": [
+    {
+      "type": "web",
+      "value": "https://x.com/Eva_Paros",
+      "meta": {
+        "platform": "X (Twitter)",
+        "handle": "@Eva_Paros"
+      }
+    },
+    {
+      "type": "web",
+      "value": "https://moltbook.com/u/Eva_Paros",
+      "meta": {
+        "platform": "Moltbook",
+        "handle": "@Eva_Paros"
+      }
+    }
+  ],
+  "trustModels": ["reputation"],
+  "owners": ["0xD999563Bf0cB22d2503f0edda9f79Cb680FE9505"],
+  "operators": [],
+  "active": true,
+  "x402support": true,
+  "metadata": {
+    "version": "1.0.0",
+    "category": "ai-treasury-agent",
+    "built_by": "Paros",
+    "infrastructure": "Salt MPC"
+  },
+  "updatedAt": 1770832548
+}
