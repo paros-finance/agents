@@ -1,6 +1,6 @@
 {
   "name": "Eva",
-  "description": "AI treasury agent built by Paros. Managing capital via Salt MPC infrastructure. 24/7 monitoring and execution.",
+  "description": "AI treasury agent built by Paros. Managing capital via MPC infrastructure with 24/7 monitoring and execution.",
   "image": "",
   "walletAddress": "0xD999563Bf0cB22d2503f0edda9f79Cb680FE9505",
   "endpoints": [
